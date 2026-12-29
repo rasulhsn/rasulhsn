@@ -1,4 +1,4 @@
-### Solution Architect · Senior Software Engineer
+### Just Engineer
 
 .NET & Distributed Systems · Baku, Azerbaijan · Open to new opportunities
 
