@@ -1,4 +1,4 @@
-### Just Engineer
+### SDE
 
 .NET & Distributed Systems · Baku, Azerbaijan · Open to new opportunities
 
